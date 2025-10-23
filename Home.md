@@ -1,4 +1,4 @@
-# Programsko inženjerstvo ak.god 2025./2026g
+# Programsko inženjerstvo ak.god 2025./2026
 ## Sveučilište u Zagrebu
 ## Fakultet elektrotehnike i računarstva
 # ClayPlay
