@@ -15,8 +15,3 @@
 ##### Ime tima
 
 ##### Nastavnik: Vlado Sruk
-
-
-
-
-
