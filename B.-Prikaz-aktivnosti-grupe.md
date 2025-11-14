@@ -94,11 +94,11 @@
 | Aktivnost                     | Toni Brajko | Ivan Josip Kardum | Bruno Komočar | Marko Malenica | Filip Mihalj | Pavle Stanarević |
 |------------------------------|:-----------:|:------------------:|:--------------:|:---------------:|:-------------:|:-----------------:|
 | Opis projektnog zadatka      |             |         1h         |                |                 |               |                   |
-| Funkcionalni zahtjevi        |       2h      |         2h         |        2h        |                 |               |                   |
-| Opis pojedinih obrazaca      |             |                    |                |                 |               |                   |
-| Dijagram obrazaca            |             |                    |                |                 |               |                   |
-| Sekvencijski dijagrami       |             |                    |                |                 |               |                   |
-| Opis ostalih zahtjeva        |             |                    |                |                 |               |                   |
+| Funkcionalni zahtjevi        |       2h    |         2h         |        2h      |        2h       |               |                   |
+| Opis pojedinih obrazaca      |             |                    |                |        2h       |               |                   |
+| Dijagram obrazaca            |             |                    |                |        1h       |               |                   |
+| Sekvencijski dijagrami       |             |                    |                |        2h       |               |                   |
+| Opis ostalih zahtjeva        |             |                    |                |        1h       |               |                   |
 | Arhitektura i dizajn sustava |             |         3h         |                |                 |               |                   |
 | Baza podataka                |             |         1h         |                |                 |               |                   |
 | Dijagram razreda             |             |         2h         |                |                 |               |                   |
@@ -109,7 +109,7 @@
 | Ispitivanje programskog rješenja |         |                    |                |                 |               |                   |
 | Dijagram razmještaja         |             |                    |                |                 |               |                   |
 | Upute za puštanje u pogon    |             |                    |                |                 |               |                   |
-| Dnevnik sastajanja           |             |                    |                |                 |       1h        |                 |
+| Dnevnik sastajanja           |             |                    |                |                 |       1h      |                 |
 | Zaključak i budući rad       |             |                    |                |                 |               |                   |
 | Popis literature             |             |                    |                |                 |               |                   |
 
@@ -117,10 +117,10 @@
 
 | Aktivnost                                                       | Toni Brajko | Ivan Josip Kardum | Bruno Komočar | Marko Malenica | Filip Mihalj | Pavle Stanarević |
 |-----------------------------------------------------------------|:-----------:|:------------------:|:--------------:|:---------------:|:------------:|:-----------------:|
-| **Inicijalizacija projekta**                          |             |                  |        2h        |                 |              |                   |
+| **Inicijalizacija projekta**                          |             |                  |        2h        |                |              |                   |
 | **Postavljanje Docker-a**                          |             |                  |        2h        |                 |              |                   |
-| **Dizajn i modeliranje baze podataka**                          |             |         6h         |                |                 |              |                   |
-| **Implementacija baze (SQL tablice, ograničenja, relacije)**   |             |          2h         |        1h        |                 |              |                   |
+| **Dizajn i modeliranje baze podataka**                          |             |         6h         |                |        5h         |              |                   |
+| **Implementacija baze (SQL tablice, ograničenja, relacije)**   |             |          2h         |        1h        |        2h         |              |                   |
 | **Nadogradnje baze (trigeri, inicijalni podaci, administratori)** |           |         4h         |        1h        |                 |              |                   |
 | **Implementacija autentifikacije (Login + Register)** |      3h       |              |        4h        |                 |              |                   |
 | **Implementacija Google servisa OAuth 2.0** |      4h       |              |                |                 |              |                   |
@@ -136,7 +136,7 @@
 | **Frontend funkcionalnosti: trgovina i košarica**               |             |                    |                |                 |              |                   |
 | **Frontend funkcionalnosti: pregled i uređivanje profila**      |             |                    |                |                 |       3h     | 
 | **Frontend funkcionalnosti: prikaz lokacije putem karte**       |             |                    |                |                 |       3h     |                   |
-| **Postavljanje aplikacije na poslužitelj**       |             |                    |       3h         |                 |            |                   |
+| **Postavljanje aplikacije na poslužitelj**       |             |                    |       3h         |         5h        |            |                   |
 
 # Dijagram pregleda promjena 
 
