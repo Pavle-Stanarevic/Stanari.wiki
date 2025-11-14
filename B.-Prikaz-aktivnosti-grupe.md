@@ -60,7 +60,7 @@
 > * Provjera funkcionalnosti baze podataka
 
 
-
+# Plan rada
 
 # Tablica aktivnosti
 
