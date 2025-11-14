@@ -31,12 +31,12 @@
 * Prisustvovali: T.Brajko, I.J.Kardum, B.Komočar,I.J.Kardum,, F.Mihalj, P.Stanarević 
 * Teme sastanka:
 
-
+> *Napravljen dizajn svih stranica u Figmi
 > * Dogovor o korištenim alatima u projektu
 >> * Spring Boot, React i PostgreSQL kao glavne tehnologije razvoja
 >> * Figma za dizajn korisničkog sučelja
 >> * Discord za komunikaciju tima
-> Napravljen dizajn svih stranica u Figmu
+
 
 3. sastanak
 * Datum: u ovom formatu: 15. listopada 2025.
