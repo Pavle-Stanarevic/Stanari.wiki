@@ -2,5 +2,6 @@
 | ---- |:--------------------- |:------- |:---------- |
 |  0.1 | Inicijalni commit - stvoreni README.md i LICENCE.md  | Pavle Stanarević | 10.10.2025 |
 |  0.2 | Stvorena inicijalna struktura projekta i kopiran predložak za Wiki od profesora Sruka | Bruno Komočar | 19.10.2025. |
-|  0.3 |                       |         |            |
+|  0.3 | Dodana analiza zahtjeva | Toni Brajko & Bruno Komočar | 23.10.2025. |
+
 
