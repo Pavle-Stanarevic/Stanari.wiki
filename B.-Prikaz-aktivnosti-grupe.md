@@ -4,26 +4,26 @@
 
 1. sastanak
 * Datum: 10. listopada 2025.
-* Prisustvovali: T.Brajko, I.J.Kardum, B.Komočar,I.J.Kardum, F.Mihalj, P.Stanarević 
+* Prisustvovali: T.Brajko, I.J.Kardum, B.Komočar, M.Malenica, P.Stanarević, F.Mihalj
 * Teme sastanka:
 > * Napravljena WhatsApp grupa i smišljeno ime tima
 
 2. sastanak
 * Datum: 15. listopada 2025.
-* Prisustvovali: I.J.Kardum, B.Komočar,I.J.Kardum, F.Mihalj, P.Stanarević 
+* Prisustvovali: I.J.Kardum, B.Komočar, M.Malenica, P.Stanarević, F.Mihalj
 * Teme sastanka:
 
 > * Napravljen GitHub repozitorij za tim
 > * Postavljen Discord server za komunikaciju članova tima
 > * Dogovorena osnovna struktura projekta
 > *  Određene su uloge na projektu:
->> * Frontend: P. Stanarević (vođa tima)
+>> * Frontend: P. Stanarević (vođa tima), F. Mihalj
 >> * Backend: B.Komočar, T. Brajko
->> * Baze i dokumentacija: I.J.Kardum, I.J.Kardum
+>> * Baze i dokumentacija: I.J.Kardum, M. Malenica
 
 3. sastanak
 * Datum: 15. listopada 2025.
-* Prisustvovali: T.Brajko, I.J.Kardum, B.Komočar,I.J.Kardum, F.Mihalj, P.Stanarević 
+* Prisustvovali: T.Brajko, I.J.Kardum, B.Komočar, M.Malenica, P.Stanarević, F.Mihalj
 * Teme sastanka:
 
 > * Napravljen dizajn svih stranica u Figmi
@@ -32,8 +32,8 @@
 >> * Figma za dizajn korisničkog sučelja
 >> * Discord za komunikaciju tima
 
-3. sastanak
-* Datum: 15. listopada 2025.
+4. sastanak
+* Datum: 5. studenoga 2025.
 * Prisustvovali: T.Brajko, I.J.Kardum, B.Komočar,I.J.Kardum, F.Mihalj, P.Stanarević 
 * Teme sastanka:
 
