@@ -7,9 +7,9 @@
 * Prisustvovali: T.Brajko, I.J.Kardum, B.Komočar,I.J.Kardum,, F.Mihalj, P.Stanarević 
 * Teme sastanka:
 >Određene su uloge na projektu
->> Frontend: P. Stanarević (vođa tima)
->> Backend: B.Komočar, T. Brajko
->> Baze i dokumentacija: I.J.Kardum, I.J.Kardum
+>> * Frontend: P. Stanarević (vođa tima)
+>> * Backend: B.Komočar, T. Brajko
+>>  Baze i dokumentacija: I.J.Kardum, I.J.Kardum
 
 2. sastanak
 * Datum: u ovom formatu: 15. listopada 2021.
