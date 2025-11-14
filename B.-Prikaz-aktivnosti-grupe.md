@@ -16,9 +16,9 @@
 >> * Frontend: P. Stanarević (vođa tima)
 >> * Backend: B.Komočar, T. Brajko
 >> *Baze i dokumentacija: I.J.Kardum, I.J.Kardum
-> *Napravljen GitHub repozitorij za tim.
-> *Postavljen Discord server za komunikaciju članova tima.
-> *Dogovorena osnovna struktura projekta.
+ *Napravljen GitHub repozitorij za tim.
+ *Postavljen Discord server za komunikaciju članova tima.
+ *Dogovorena osnovna struktura projekta.
 
 
 2. sastanak
