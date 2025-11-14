@@ -6,7 +6,6 @@
 * Datum: 10. listopada 2025.
 * Prisustvovali: T.Brajko, I.J.Kardum, B.Komočar,I.J.Kardum,, F.Mihalj, P.Stanarević 
 * Teme sastanka:
->Naparavljena Whats App grupa
 >Određene su uloge na projektu
 >> * Frontend: P. Stanarević (vođa tima)
 >> * Backend: B.Komočar, T. Brajko
