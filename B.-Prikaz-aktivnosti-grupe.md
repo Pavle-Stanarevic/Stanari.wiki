@@ -8,9 +8,8 @@
 * Teme sastanka:
 > * Napravljena WhatsApp grupa i smišljeno ime tima
 
-
 2. sastanak
-* Datum: u ovom formatu: 15. listopada 2025.
+* Datum: 15. listopada 2025.
 * Prisustvovali: I.J.Kardum, B.Komočar,I.J.Kardum, F.Mihalj, P.Stanarević 
 * Teme sastanka:
 
@@ -23,8 +22,8 @@
 >> * Baze i dokumentacija: I.J.Kardum, I.J.Kardum
 
 3. sastanak
-* Datum: u ovom formatu: 15. listopada 2025.
-* Prisustvovali: T.Brajko, I.J.Kardum, B.Komočar,I.J.Kardum,, F.Mihalj, P.Stanarević 
+* Datum: 15. listopada 2025.
+* Prisustvovali: T.Brajko, I.J.Kardum, B.Komočar,I.J.Kardum, F.Mihalj, P.Stanarević 
 * Teme sastanka:
 
 > * Napravljen dizajn svih stranica u Figmi
@@ -32,6 +31,16 @@
 >> * Spring Boot, React i PostgreSQL kao glavne tehnologije razvoja
 >> * Figma za dizajn korisničkog sučelja
 >> * Discord za komunikaciju tima
+
+3. sastanak
+* Datum: 15. listopada 2025.
+* Prisustvovali: T.Brajko, I.J.Kardum, B.Komočar,I.J.Kardum, F.Mihalj, P.Stanarević 
+* Teme sastanka:
+
+> * Završena implementacija stranica za prijavu i registraciju
+>> * Frontend login i register forme dovršene
+> * Backend i baza podataka kreću s implementacijom
+
 
 
 3. sastanak
