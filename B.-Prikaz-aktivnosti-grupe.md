@@ -62,31 +62,32 @@
 
 # Plan rada
 
-| Aktivnost                                  | Tjedan 1 | Tjedan 2 | Tjedan 3 | Tjedan 4 | Tjedan 5 | Tjedan 6 |
-|--------------------------------------------|:--------:|:--------:|:--------:|:--------:|:--------:|:--------:|
-| Organizacija tima i komunikacije           | P. Stanarević |          |          |          |          |          |
-| Kreiran GitHub repozitorij                 | I. J. Kardum   |          |          |          |          |          |
-| Postavljen Discord server                  | F. Mihalj      |          |          |          |          |          |
-| Definirane uloge                           | P. Stanarević  |          |          |          |          |          |
-| Dizajn svih stranica (Figma)               |                | P. Stanarević | P. Stanarević |          |          |          |
-| Funkcionalni zahtjevi                      | T. Brajko      | T. Brajko      |          |          |          |          |
-| Arhitektura i dizajn sustava               |                |                | B. Komočar    |          |          |          |
-| Izrada baze podataka                       |                | I. J. Kardum   | M. Malenica   |          |          |          |
-| Backend: Login/Register                    |                |                | B. Komočar    | T. Brajko |          |          |
-| Frontend: Login/Register                   |                |                | P. Stanarević | F. Mihalj |          |          |
-| Backend: OAuth (Google prijava)            |                |                |               | B. Komočar | B. Komočar |         |
-| Frontend: OAuth (Google prijava)           |                |                |               | P. Stanarević | F. Mihalj |         |
-| Backend: Kreiranje radionica               |                |                |               | B. Komočar | T. Brajko |         |
-| Frontend: Prijava na radionicu             |                |                |               | P. Stanarević | F. Mihalj |         |
-| Backend: Prijava na radionicu              |                |                |               | B. Komočar | T. Brajko |         |
-| Frontend: Uređivanje profila               |                |                |               |            | P. Stanarević | F. Mihalj |
-| Integracija front–back                     |                |                |               |            | B. Komočar | P. Stanarević |
-| Implementacija karte (OSM / Google Maps)   |                |                |               |            | F. Mihalj |           |
-| Testiranje API-ja                          |                |                |               |            | T. Brajko | B. Komočar |
-| Testiranje frontenda                       |                |                |               |            |            | F. Mihalj |
-| Dokumentacija (Dnevnik sastajanja)         | F. Mihalj | F. Mihalj | F. Mihalj | F. Mihalj | F. Mihalj | F. Mihalj |
-| Dokumentacija (tehnička)                   |                | I. J. Kardum | M. Malenica |          |          |          |
-| Priprema završne prezentacije              |                |                |             |            |          | P. Stanarević |
+| Aktivnost                                  | T1 | T2 | T3 | T4 | T5 | T6 |
+|--------------------------------------------|:--:|:--:|:--:|:--:|:--:|:--:|
+| Organizacija tima i komunikacije           | PS |    |    |    |    |    |
+| Kreiran GitHub repozitorij                 | BK|    |    |    |    |    |
+| Postavljen Discord server                  | BK |    |    |    |    |    |
+| Definirane uloge                           | PS |    |    |    |    |    |
+| Dizajn svih stranica (Figma)               |    | PS, FM | PS, FM|    |    |    |
+| Funkcionalni zahtjevi                      | TB, BK | TB, BK |    |    |    |    |
+| Arhitektura i dizajn sustava               |    |    | BK |    |    |    |
+| Izrada baze podataka                       |    | IJK| MM |    |    |    |
+| Backend: Login/Register                    |    |    | BK | TB |    |    |
+| Frontend: Login/Register                   |    |    | FM, PS | FM, PS|    |    |
+| Backend: OAuth (Google prijava)            |    |    |    | BK | BK |    |
+| Frontend: OAuth (Google prijava)           |    |    |    | PS | PS |    |
+| Backend: Kreiranje radionica               |    |    |    | BK | TB |    |
+| Frontend: Prijava na radionicu             |    |    |    | PS | FM |    |
+| Backend: Prijava na radionicu              |    |    |    | BK | TB |    |
+| Frontend: Uređivanje profila               |    |    |    |    | PS | FM |
+| Integracija front–back                     |    |    |    |    | BK | PS |
+| Implementacija karte (OSM / Google Maps)   |    |    |    |    | FM |    |
+| Testiranje API-ja                           |    |    |    |    | TB | BK |
+| Testiranje frontenda                       |    |    |    |    |    | PS, FM |
+| Dokumentacija (Dnevnik sastajanja)         | FM | FM | FM | FM | FM | FM |
+| Dokumentacija (tehnička)                   |    | IJK| MM |    |    |    |
+
+
 
 # Tablica aktivnosti
 
