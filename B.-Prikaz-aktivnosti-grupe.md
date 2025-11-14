@@ -3,14 +3,14 @@
 # Dnevnik sastajanja
 
 1. sastanak
-* Datum: u ovom formatu: 15. listopada 2021.
-* Prisustvovali: I.Prezime, I.Prezime
+* Datum: u ovom formatu: 10. listopada 2025.
+* Prisustvovali: T.Brajko, I.J.Kardum, B.Komočar,I.J.Kardum,, F.Mihalj, P.Stanarević 
 * Teme sastanka:
-> * opis prve teme npr.
->> * LOŠE dogovor načina komunikacije 
->> * BOLJE uspostavljena Discord grupa svih članova  i demonstratora
-> * opis druge teme
-> * poveznica na issue (kratki link npr. #22 vidi [link](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/autolinked-references-and-urls)
+>Određene su uloge na projektu
+>> Frontend: P. Stanarević (vođa tima)
+>> Backend: B.Komočar, T. Brajko
+>> Baze i dokumentacija: I.J.Kardum, I.J.Kardum
+
 2. sastanak
 * Datum: u ovom formatu: 15. listopada 2021.
 * Prisustvovali: I.Prezime, I.Prezime
