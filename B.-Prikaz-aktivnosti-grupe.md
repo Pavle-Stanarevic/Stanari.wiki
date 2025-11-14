@@ -61,16 +61,6 @@
 
 
 
-3. sastanak
-* Datum: u ovom formatu: 15. listopada 2025.
-* Prisustvovali: I.J.Kardum, B.Komočar,I.J.Kardum,, F.Mihalj, P.Stanarević 
-* Teme sastanka:
-
-# Plan rada
-> Tablični/Gantt/Kanban prikaz 
-> * Prikaz vremenskog plana rada ključnih aktivnosti (tjedna granulacija)
-> * Uključuje akronime angažiranih članova tima
-> TODO: primjer
 
 # Tablica aktivnosti
 
