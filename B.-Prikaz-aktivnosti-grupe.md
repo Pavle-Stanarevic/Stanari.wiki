@@ -8,26 +8,36 @@
 * Teme sastanka:
 >Napravljena WhatsApp grupa i smišljeno ime tima
 
+
 2. sastanak
 * Datum: u ovom formatu: 15. listopada 2025.
 * Prisustvovali: I.J.Kardum, B.Komočar,I.J.Kardum,, F.Mihalj, P.Stanarević 
 * Teme sastanka:
 
->Napravljen GitHub repozitorij za tim.
+> * Napravljen GitHub repozitorij za tim.
 
->Postavljen Discord server za komunikaciju članova tima.
+> * Postavljen Discord server za komunikaciju članova tima.
 
->Dogovorena osnovna struktura projekta.
+> * Dogovorena osnovna struktura projekta.
 
->Određene su uloge na projektu
+> Određene su uloge na projektu:
 
 >> * Frontend: P. Stanarević (vođa tima)
 >> * Backend: B.Komočar, T. Brajko
->> *Baze i dokumentacija: I.J.Kardum, I.J.Kardum
+>> * Baze i dokumentacija: I.J.Kardum, I.J.Kardum
+
+3. sastanak
+* Datum: u ovom formatu: 15. listopada 2025.
+* Prisustvovali: I.J.Kardum, B.Komočar,I.J.Kardum,, F.Mihalj, P.Stanarević 
+* Teme sastanka:
+
+> * Dogovor o korištenim alatima i tehnologijama u projektu
+>> * Spring Boot, React i PostgreSQL kao glavne tehnologije razvoja
+>> * Figma za dizajn korisničkog sučelja
+>> * Discord za komunikaciju tima
 
 
-
-2. sastanak
+3. sastanak
 * Datum: u ovom formatu: 15. listopada 2025.
 * Prisustvovali: I.J.Kardum, B.Komočar,I.J.Kardum,, F.Mihalj, P.Stanarević 
 * Teme sastanka:
