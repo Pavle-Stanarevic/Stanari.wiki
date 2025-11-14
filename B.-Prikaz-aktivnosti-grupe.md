@@ -65,12 +65,14 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
 | **Implementacija backend API-ja za rezervacije i izložbe**      |             |                    |                |                 |              |                   |
 | **Implementacija backend API-ja za trgovinu i recenzije**       |             |                    |                |                 |              |                   |
 | **Upload i upravljanje datotekama (slike)**                     |             |                    |                |                 |              |                   |
-| **Frontend dizajn glavnih stranica (layout, navigacija)**       |             |                    |                |                 |              |                   |
-| **Frontend funkcionalnosti: registracija i prijava**            |             |                    |                |                 |              |                   |
+| **Frontend dizajn glavnih stranica (layout, navigacija)**       |             |                    |                |                 |       2h     |                   |
+| **Frontend funkcionalnosti: registracija i prijava**            |             |                    |                |                 |       4h     |                   |
 | **Frontend funkcionalnosti: radionice i filtriranje**           |             |                    |                |                 |              |                   |
 | **Frontend funkcionalnosti: izložbe i prijave**                 |             |                    |                |                 |              |                   |
 | **Frontend funkcionalnosti: trgovina i košarica**               |             |                    |                |                 |              |                   |
-
+| **Frontend funkcionalnosti: pregled i uređivanje profila**      |             |                    |                |                 |       3h     | 
+|
+| **Frontend funkcionalnosti: prikaz lokacije putem karte**       |             |                    |                |                 |       3h     |
 
 # Dijagram pregleda promjena 
 
