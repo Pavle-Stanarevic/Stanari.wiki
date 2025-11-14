@@ -6,7 +6,7 @@
 * Datum: 10. listopada 2025.
 * Prisustvovali: T.Brajko, I.J.Kardum, B.Komočar,I.J.Kardum,, F.Mihalj, P.Stanarević 
 * Teme sastanka:
->Napravljena WhatsApp grupa i smišljeno ime tima
+> * Napravljena WhatsApp grupa i smišljeno ime tima
 
 
 2. sastanak
