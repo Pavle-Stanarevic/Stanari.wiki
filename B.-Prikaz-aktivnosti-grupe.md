@@ -62,6 +62,34 @@
 
 # Plan rada
 
+### 📅 Plan rada (Gantt – tjedna granulacija)
+
+| Aktivnost                                  | T1 (10.–16.10.) | T2 (17.–23.10.) | T3 (24.–30.10.) | T4 (31.10.–6.11.) | T5 (7.–13.11.) | T6 (14.–20.11.) |
+|--------------------------------------------|:---------------:|:---------------:|:---------------:|:-----------------:|:--------------:|:----------------:|
+| Organizacija tima i komunikacije           |       PS        |                 |                 |                   |                |                  |
+| Izrada GitHub repozitorija                 |       IJK       |                 |                 |                   |                |                  |
+| Postavljanje Discord servera               |       FM        |                 |                 |                   |                |                  |
+| Definiranje uloga                          |       PS        |                 |                 |                   |                |                  |
+| Dizajn aplikacije (Figma)                  |                 |       PS        |       FM        |                   |                |                  |
+| Funkcionalni zahtjevi                      |       TB        |       TB        |                 |                   |                |                  |
+| Arhitektura sustava                        |                 |       TB        |       BK        |                   |                |                  |
+| Izrada baze podataka                       |                 |       IJK       |       MM        |                   |                |                  |
+| Backend: Login/Register                    |                 |                 |       BK        |       TB          |                |                  |
+| Frontend: Login/Register                    |                 |                 |       PS        |       FM          |                |                  |
+| Backend: OAuth (Google prijava)            |                 |                 |                 |       BK          |       BK       |                  |
+| Frontend: OAuth (Google prijava)           |                 |                 |                 |       PS          |       FM       |                  |
+| Backend: Kreiranje radionica               |                 |                 |                 |       BK          |       TB       |                  |
+| Frontend: Prijava na radionicu             |                 |                 |                 |       PS          |       FM       |                  |
+| Backend: Prijava na radionicu              |                 |                 |                 |       BK          |       TB       |                  |
+| Frontend: Uređivanje profila               |                 |                 |                 |                   |       PS       |       FM         |
+| Integracija front–back                     |                 |                 |                 |                   |       BK       |       PS         |
+| Implementacija karte (OSM/Google Maps)     |                 |                 |                 |                   |       FM       |                  |
+| Testiranje API-ja                           |                 |                 |                 |                   |       TB       |       BK         |
+| Testiranje frontenda                       |                 |                 |                 |                   |                |       FM         |
+| Dokumentacija (Dnevnik sastajanja)         |       FM        |       FM        |       FM        |        FM         |       FM       |        FM        |
+| Dokumentacija (tehnička – API, dijagrami)  |                 |       IJK       |       MM        |                   |                |                  |
+| Priprema za završnu prezentaciju           |                 |                 |                 |                   |                |       PS         |
+
 # Tablica aktivnosti
 
 ### Upravljanje projektom
