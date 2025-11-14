@@ -72,8 +72,7 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
 | **Frontend funkcionalnosti: trgovina i košarica**               |             |                    |                |                 |              |                   |
 | **Frontend funkcionalnosti: pregled i uređivanje profila**      |             |                    |                |                 |       3h     | 
 |
-| **Frontend funkcionalnosti: trgovina i košarica**               |             |                    |                |                 |              |
-
+| **Frontend funkcionalnosti: trgovina i košarica**               |             |                    |                |                 |              |                   |
 # Dijagram pregleda promjena 
 
 Prenijeti dijagram pregleda promjena nad datotekama projekta. Potrebno je na kraju
