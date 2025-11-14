@@ -1,5 +1,3 @@
-* * TO DO 
-
 # Dnevnik sastajanja
 
 1. sastanak
@@ -96,7 +94,7 @@
 | Aktivnost                     | Toni Brajko | Ivan Josip Kardum | Bruno Komočar | Marko Malenica | Filip Mihalj | Pavle Stanarević |
 |------------------------------|:-----------:|:------------------:|:--------------:|:---------------:|:-------------:|:-----------------:|
 | Opis projektnog zadatka      |             |         1h         |                |                 |               |                   |
-| Funkcionalni zahtjevi        |             |         2h         |                |                 |               |                   |
+| Funkcionalni zahtjevi        |       2h      |         2h         |        2h        |                 |               |                   |
 | Opis pojedinih obrazaca      |             |                    |                |                 |               |                   |
 | Dijagram obrazaca            |             |                    |                |                 |               |                   |
 | Sekvencijski dijagrami       |             |                    |                |                 |               |                   |
@@ -120,13 +118,15 @@
 | Aktivnost                                                       | Toni Brajko | Ivan Josip Kardum | Bruno Komočar | Marko Malenica | Filip Mihalj | Pavle Stanarević |
 |-----------------------------------------------------------------|:-----------:|:------------------:|:--------------:|:---------------:|:------------:|:-----------------:|
 | **Dizajn i modeliranje baze podataka**                          |             |         6h         |                |                 |              |                   |
-| **Implementacija baze (SQL tablice, ograničenja, relacije)**   |             |          2h         |                |                 |              |                   |
-| **Nadogradnje baze (trigeri, inicijalni podaci, administratori)** |           |         4h         |                |                 |              |                   |
-| **Implementacija autentifikacije i autorizacije (Spring Security + OAuth)** | |              |                |                 |              |                   |
-| **Implementacija backend API-ja za radionice**                  |             |                    |                |                 |              |                   |
-| **Implementacija backend API-ja za rezervacije i izložbe**      |             |                    |                |                 |              |                   |
+| **Implementacija baze (SQL tablice, ograničenja, relacije)**   |             |          2h         |        1h        |                 |              |                   |
+| **Nadogradnje baze (trigeri, inicijalni podaci, administratori)** |           |         4h         |        1h        |                 |              |                   |
+| **Implementacija autentifikacije (Login + Register)** |      3h       |              |        4h        |                 |              |                   |
+| **Implementacija Google servisa OAuth 2.0** |      4h       |              |                |                 |              |                   |
+| **Implementacija backend API-ja za radionice**                  |      1h       |                    |        5h        |                 |              |                   |
+| **Implementacija backend API-ja za rezervacije**      |      1h       |                    |        3h        |                 |              |                   |
+| **Implementacija backend API-ja za izložbe**      |             |                    |                |                 |              |                   |
 | **Implementacija backend API-ja za trgovinu i recenzije**       |             |                    |                |                 |              |                   |
-| **Upload i upravljanje datotekama (slike)**                     |             |                    |                |                 |              |                   |
+| **Upload i upravljanje datotekama (slike)**                     |      2h       |                    |                |                 |              |                   |
 | **Frontend dizajn glavnih stranica (layout, navigacija)**       |             |                    |                |                 |       2h     |       5h            |
 | **Frontend funkcionalnosti: registracija i prijava**            |             |                    |                |                 |       4h     |       2h            |
 | **Frontend funkcionalnosti: radionice i filtriranje**           |             |                    |                |                 |              |       4h            |
@@ -134,6 +134,7 @@
 | **Frontend funkcionalnosti: trgovina i košarica**               |             |                    |                |                 |              |                   |
 | **Frontend funkcionalnosti: pregled i uređivanje profila**      |             |                    |                |                 |       3h     | 
 | **Frontend funkcionalnosti: prikaz lokacije putem karte**       |             |                    |                |                 |       3h     |                   |
+| **Postavljanje aplikacije na poslužitelj**       |             |                    |       3h         |                 |            |                   |
 
 # Dijagram pregleda promjena 
 
