@@ -3,7 +3,7 @@
 # Dnevnik sastajanja
 
 1. sastanak
-* Datum: u ovom formatu: 10. listopada 2025.
+* Datum: 10. listopada 2025.
 * Prisustvovali: T.Brajko, I.J.Kardum, B.Komočar,I.J.Kardum,, F.Mihalj, P.Stanarević 
 * Teme sastanka:
 >Određene su uloge na projektu
