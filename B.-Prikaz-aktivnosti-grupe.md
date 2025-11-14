@@ -29,37 +29,49 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
 
 # Tablica aktivnosti
 
-_**Kontinuirano osvježavanje**_
+### Upravljanje projektom
 
-Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe po
-aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu komponentu, možete oblikovati tablicu ili ispisati za svaku osobu.
+| Aktivnost                     | Toni Brajko | Ivan Josip Kardum | Bruno Komočar | Marko Malenica | Filip Mihalj | Pavle Stanarević |
+|------------------------------|:-----------:|:------------------:|:--------------:|:---------------:|:-------------:|:-----------------:|
+| Opis projektnog zadatka      |             |         1h         |                |                 |               |                   |
+| Funkcionalni zahtjevi        |             |         2h         |                |                 |               |                   |
+| Opis pojedinih obrazaca      |             |                    |                |                 |               |                   |
+| Dijagram obrazaca            |             |                    |                |                 |               |                   |
+| Sekvencijski dijagrami       |             |                    |                |                 |               |                   |
+| Opis ostalih zahtjeva        |             |                    |                |                 |               |                   |
+| Arhitektura i dizajn sustava |             |         3h         |                |                 |               |                   |
+| Baza podataka                |             |         1h         |                |                 |               |                   |
+| Dijagram razreda             |             |         2h         |                |                 |               |                   |
+| Dijagram stanja              |             |                    |                |                 |               |                   |
+| Dijagram aktivnosti          |             |                    |                |                 |               |                   |
+| Dijagram komponenti          |             |                    |                |                 |               |                   |
+| Korištene tehnologije i alati|             |                    |                |                 |               |                   |
+| Ispitivanje programskog rješenja |         |                    |                |                 |               |                   |
+| Dijagram razmještaja         |             |                    |                |                 |               |                   |
+| Upute za puštanje u pogon    |             |                    |                |                 |               |                   |
+| Dnevnik sastajanja           |             |                    |                |                 |               |                   |
+| Zaključak i budući rad       |             |                    |                |                 |               |                   |
+| Popis literature             |             |                    |                |                 |               |                   |
 
-* Upravljanje projektom
-* Opis projektnog zadatka
-* Funkcionalni zahtjevi
-* Opis pojedinih obrazaca
-* Dijagram obrazaca
-* Sekvencijski dijagrami
-* Opis ostalih zahtjeva
-* Arhitektura i dizajn sustava
-* Baza podataka
-* Dijagram razreda
-* Dijagram stanja
-* Dijagram aktivnosti
-* Dijagram komponenti
-* Korištene tehnologije i alati
-* Ispitivanje programskog rješenja
-* Dijagram razmještaja
-* Upute za puštanje u pogon
-* Dnevnik sastajanja
-* Zaključak i budući rad
-* Popis literature
-* Dodatne stavke kako ste podijelili
-* izradu aplikacije
-* npr. izrada početne stranice
-* izrada baze podataka
-* spajanje s bazom podataka
-* izrada prezentacije
+### Dodatne stavke
+
+## Tablica aktivnosti
+
+| Aktivnost                                                       | Toni Brajko | Ivan Josip Kardum | Bruno Komočar | Marko Malenica | Filip Mihalj | Pavle Stanarević |
+|-----------------------------------------------------------------|:-----------:|:------------------:|:--------------:|:---------------:|:------------:|:-----------------:|
+| **Dizajn i modeliranje baze podataka**                          |             |         6h         |                |                 |              |                   |
+| **Implementacija baze (SQL tablice, ograničenja, relacije)**   |             |          2h         |                |                 |              |                   |
+| **Nadogradnje baze (trigeri, inicijalni podaci, administratori)** |           |         4h         |                |                 |              |                   |
+| **Implementacija autentifikacije i autorizacije (Spring Security + OAuth)** | |              |                |                 |              |                   |
+| **Implementacija backend API-ja za radionice**                  |             |                    |                |                 |              |                   |
+| **Implementacija backend API-ja za rezervacije i izložbe**      |             |                    |                |                 |              |                   |
+| **Implementacija backend API-ja za trgovinu i recenzije**       |             |                    |                |                 |              |                   |
+| **Upload i upravljanje datotekama (slike)**                     |             |                    |                |                 |              |                   |
+| **Frontend dizajn glavnih stranica (layout, navigacija)**       |             |                    |                |                 |              |                   |
+| **Frontend funkcionalnosti: registracija i prijava**            |             |                    |                |                 |              |                   |
+| **Frontend funkcionalnosti: radionice i filtriranje**           |             |                    |                |                 |              |                   |
+| **Frontend funkcionalnosti: izložbe i prijave**                 |             |                    |                |                 |              |                   |
+| **Frontend funkcionalnosti: trgovina i košarica**               |             |                    |                |                 |              |                   |
 
 
 # Dijagram pregleda promjena 
