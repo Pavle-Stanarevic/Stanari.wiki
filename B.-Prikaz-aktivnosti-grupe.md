@@ -117,6 +117,8 @@
 
 | Aktivnost                                                       | Toni Brajko | Ivan Josip Kardum | Bruno Komočar | Marko Malenica | Filip Mihalj | Pavle Stanarević |
 |-----------------------------------------------------------------|:-----------:|:------------------:|:--------------:|:---------------:|:------------:|:-----------------:|
+| **Inicijalizacija projekta**                          |             |                  |        2h        |                 |              |                   |
+| **Postavljanje Docker-a**                          |             |                  |        2h        |                 |              |                   |
 | **Dizajn i modeliranje baze podataka**                          |             |         6h         |                |                 |              |                   |
 | **Implementacija baze (SQL tablice, ograničenja, relacije)**   |             |          2h         |        1h        |                 |              |                   |
 | **Nadogradnje baze (trigeri, inicijalni podaci, administratori)** |           |         4h         |        1h        |                 |              |                   |
