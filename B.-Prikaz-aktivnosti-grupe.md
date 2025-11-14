@@ -12,12 +12,14 @@
 * Datum: u ovom formatu: 15. listopada 2025.
 * Prisustvovali: I.J.Kardum, B.Komočar,I.J.Kardum,, F.Mihalj, P.Stanarević 
 * Teme sastanka:
->Određene su uloge na projektu
+
 >Napravljen GitHub repozitorij za tim.
 
 >Postavljen Discord server za komunikaciju članova tima.
 
 >Dogovorena osnovna struktura projekta.
+
+>Određene su uloge na projektu
 
 >> * Frontend: P. Stanarević (vođa tima)
 >> * Backend: B.Komočar, T. Brajko
