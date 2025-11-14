@@ -55,8 +55,6 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
 
 ### Dodatne stavke
 
-## Tablica aktivnosti
-
 | Aktivnost                                                       | Toni Brajko | Ivan Josip Kardum | Bruno Komočar | Marko Malenica | Filip Mihalj | Pavle Stanarević |
 |-----------------------------------------------------------------|:-----------:|:------------------:|:--------------:|:---------------:|:------------:|:-----------------:|
 | **Dizajn i modeliranje baze podataka**                          |             |         6h         |                |                 |              |                   |
