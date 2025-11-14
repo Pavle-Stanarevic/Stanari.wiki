@@ -22,7 +22,7 @@
 >> * Baze i dokumentacija: I.J.Kardum, M. Malenica
 
 3. sastanak
-* Datum: 15. listopada 2025.
+* Datum: 28. listopada 2025.
 * Prisustvovali: T.Brajko, I.J.Kardum, B.Komočar, M.Malenica, P.Stanarević, F.Mihalj
 * Teme sastanka:
 
