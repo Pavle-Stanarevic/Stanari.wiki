@@ -1,6 +1,6 @@
 * * TO DO 
 
-#Dnevnik sastajanja
+# Dnevnik sastajanja
 _**Kontinuirano osvježavanje**_
 
 U ovom dijelu potrebno je redovito osvježavati dnevnik sastajanja/tjedni izvještaj aktivnosti prema predlošku.
