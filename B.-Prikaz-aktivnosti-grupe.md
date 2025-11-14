@@ -14,12 +14,10 @@
 * Prisustvovali: I.J.Kardum, B.Komočar,I.J.Kardum,, F.Mihalj, P.Stanarević 
 * Teme sastanka:
 
-> * Napravljen GitHub repozitorij za tim.
-> * Postavljen Discord server za komunikaciju članova tima.
-> * Dogovorena osnovna struktura projekta.
-
-> Određene su uloge na projektu:
-
+> * Napravljen GitHub repozitorij za tim
+> * Postavljen Discord server za komunikaciju članova tima
+> * Dogovorena osnovna struktura projekta
+> *  Određene su uloge na projektu:
 >> * Frontend: P. Stanarević (vođa tima)
 >> * Backend: B.Komočar, T. Brajko
 >> * Baze i dokumentacija: I.J.Kardum, I.J.Kardum
