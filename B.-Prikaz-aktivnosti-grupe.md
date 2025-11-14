@@ -17,7 +17,7 @@
 > * Postavljen Discord server za komunikaciju članova tima
 > * Dogovorena osnovna struktura projekta
 > *  Određene su uloge na projektu:
->> * Frontend: P. Stanarević (vođa tima), F. Mihalj
+>> * Frontend: P. Stanarević (voditelj tima), F. Mihalj
 >> * Backend: B.Komočar, T. Brajko
 >> * Baze i dokumentacija: I.J.Kardum, M. Malenica
 
