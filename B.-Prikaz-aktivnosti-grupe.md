@@ -1,4 +1,4 @@
-TO DO 
+* * TO DO 
 
 #Dnevnik sastajanja
 _**Kontinuirano osvježavanje**_
