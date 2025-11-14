@@ -15,9 +15,7 @@
 * Teme sastanka:
 
 > * Napravljen GitHub repozitorij za tim.
-
 > * Postavljen Discord server za komunikaciju članova tima.
-
 > * Dogovorena osnovna struktura projekta.
 
 > Određene su uloge na projektu:
