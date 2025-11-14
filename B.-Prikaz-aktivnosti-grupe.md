@@ -37,7 +37,7 @@
 * Prisustvovali: T.Brajko, I.J.Kardum, B.Komočar, M.Malenica, P.Stanarević, F.Mihalj
 * Teme sastanka:
 
-> * Završena implementacija stranica za prijavu i registraciju
+> * Završavanje implementacija stranica za prijavu i registraciju
 > * Dovršena baza podataka
 >> * Frontend login i register forme dovršene
 > * Backend kreće s implementacijom
