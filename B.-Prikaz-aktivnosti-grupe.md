@@ -34,12 +34,25 @@
 
 4. sastanak
 * Datum: 5. studenoga 2025.
-* Prisustvovali: T.Brajko, I.J.Kardum, B.Komočar,I.J.Kardum, F.Mihalj, P.Stanarević 
+* Prisustvovali: T.Brajko, I.J.Kardum, B.Komočar, M.Malenica, P.Stanarević, F.Mihalj
 * Teme sastanka:
 
 > * Završena implementacija stranica za prijavu i registraciju
+> * Dovršena baza podataka
 >> * Frontend login i register forme dovršene
-> * Backend i baza podataka kreću s implementacijom
+> * Backend kreće s implementacijom
+
+
+5. sastanak
+* Datum: 9. studenoga 2025.
+* Prisustvovali: T.Brajko, I.J.Kardum, B.Komočar, M.Malenica, P.Stanarević, F.Mihalj
+* Teme sastanka:
+
+> * Dovršen backend za funkcionalnosti prijave i registracije
+>> * Backend uspješno povezan s bazom podataka
+>> * Testirano osnovno spajanje frontenda i backenda
+> Započinje razvoj nove funkcionalnosti: kreiranje radionica
+> * Dovršena baza podataka
 
 
 
