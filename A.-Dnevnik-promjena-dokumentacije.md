@@ -1,12 +1,12 @@
 | Rev. | Opis promjene/dodatka | Autori  | Datum      |
 | ---- |:--------------------- |:------- |:---------- |
-|  0.1 | Inicijalni commit - stvoreni README.md i LICENCE  | Pavle Stanarević | 10.10.2025. |
-|  0.2 | Stvorena inicijalna struktura projekta i kopiran predložak za Wiki od profesora Sruka | Bruno Komočar | 19.10.2025. |
-|  0.3 | Dodana analiza zahtjeva | Toni Brajko & Bruno Komočar | 23.10.2025. |
-|  0.4 | Ažurirana analiza zahtjeva | Ivan Josip Kardum & Marko Malenica | 12.11.2025. |
-|  0.5 | Dodan opis projektnog zadatka | Ivan Josip Kardum | 13.11.2025. |
-|  0.6 | Ažurirani funkcionalni zahtjevi | Pavle Stanarević | 13.11.2025. |
-|  0.7 | Dodani podaci o arhitekturi i dizajnu sustava | Ivan Josip Kardum | 13.11.2025. |
-|  0.8 | Dodane specifikacije zahtjeva sustava | Marko Malenica | 13.11.2025. |
-|  0.9 | Ažurirani README.md i dodan CODE_OF_CONDUCT.md | Ivan Josip Kardum | 14.11.2025. |
+|  0.1 | Inicijalni commit - stvoreni README.md i LICENCE  | Pavle Stanarević | 10.10.2025 |
+|  0.2 | Stvorena inicijalna struktura projekta i kopiran predložak za Wiki od profesora Sruka | Bruno Komočar | 19.10.2025 |
+|  0.3 | Dodana analiza zahtjeva | Toni Brajko & Bruno Komočar | 23.10.2025 |
+|  0.4 | Ažurirana analiza zahtjeva | Ivan Josip Kardum & Marko Malenica | 12.11.2025 |
+|  0.5 | Dodan opis projektnog zadatka | Ivan Josip Kardum | 13.11.2025 |
+|  0.6 | Ažurirani funkcionalni zahtjevi | Pavle Stanarević | 13.11.2025 |
+|  0.7 | Dodani podaci o arhitekturi i dizajnu sustava | Ivan Josip Kardum | 13.11.2025 |
+|  0.8 | Dodane specifikacije zahtjeva sustava | Marko Malenica | 13.11.2025 |
+|  0.9 | Ažurirani README.md i dodan CODE_OF_CONDUCT.md | Ivan Josip Kardum | 14.11.2025 |
 
