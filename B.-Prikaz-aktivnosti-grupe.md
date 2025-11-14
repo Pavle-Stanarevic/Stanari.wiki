@@ -84,7 +84,7 @@
 | Ispitivanje programskog rješenja |         |                    |                |                 |               |                   |
 | Dijagram razmještaja         |             |                    |                |                 |               |                   |
 | Upute za puštanje u pogon    |             |                    |                |                 |               |                   |
-| Dnevnik sastajanja           |             |                    |                |                 |               |                   |
+| Dnevnik sastajanja           |             |                    |                |                 |               |    1h               |
 | Zaključak i budući rad       |             |                    |                |                 |               |                   |
 | Popis literature             |             |                    |                |                 |               |                   |
 
