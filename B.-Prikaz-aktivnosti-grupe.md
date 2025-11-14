@@ -48,11 +48,16 @@
 * Prisustvovali: T.Brajko, I.J.Kardum, B.Komočar, M.Malenica, P.Stanarević, F.Mihalj
 * Teme sastanka:
 
-> * Dovršen backend za funkcionalnosti prijave i registracije
->> * Backend uspješno povezan s bazom podataka
->> * Testirano osnovno spajanje frontenda i backenda
-> Započinje razvoj nove funkcionalnosti: kreiranje radionica
-> * Dovršena baza podataka
+> * Dovršavanje backenda za funkcionalnosti prijave i registracije
+> * Započinje razvoj nove funkcionalnosti: kreiranje radionica
+
+6. sastanak
+* Datum: 12. studenoga 2025.
+* Prisustvovali: T.Brajko, I.J.Kardum, B.Komočar, M.Malenica, P.Stanarević, F.Mihalj
+* Teme sastanka:
+
+> * Potrebno je dovršiti implementaciju OAuth prijave
+> * Provjera funkcionalnosti baze podataka
 
 
 
