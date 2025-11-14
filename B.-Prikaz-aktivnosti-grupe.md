@@ -4,14 +4,14 @@
 
 1. sastanak
 * Datum: 10. listopada 2025.
-* Prisustvovali: T.Brajko, I.J.Kardum, B.Komočar,I.J.Kardum,, F.Mihalj, P.Stanarević 
+* Prisustvovali: T.Brajko, I.J.Kardum, B.Komočar,I.J.Kardum, F.Mihalj, P.Stanarević 
 * Teme sastanka:
 > * Napravljena WhatsApp grupa i smišljeno ime tima
 
 
 2. sastanak
 * Datum: u ovom formatu: 15. listopada 2025.
-* Prisustvovali: I.J.Kardum, B.Komočar,I.J.Kardum,, F.Mihalj, P.Stanarević 
+* Prisustvovali: I.J.Kardum, B.Komočar,I.J.Kardum, F.Mihalj, P.Stanarević 
 * Teme sastanka:
 
 > * Napravljen GitHub repozitorij za tim
