@@ -71,8 +71,7 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
 | **Frontend funkcionalnosti: izložbe i prijave**                 |             |                    |                |                 |              |                   |
 | **Frontend funkcionalnosti: trgovina i košarica**               |             |                    |                |                 |              |                   |
 | **Frontend funkcionalnosti: pregled i uređivanje profila**      |             |                    |                |                 |       3h     | 
-|
-| **Frontend funkcionalnosti: prikaz lokacije putem karte**       |             |                    |                |                 |       3h     |
+
 
 # Dijagram pregleda promjena 
 
