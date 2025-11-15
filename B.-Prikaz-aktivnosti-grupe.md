@@ -148,6 +148,7 @@
 | **Frontend funkcionalnosti: trgovina i košarica**               |             |                    |                |                 |              |                   |
 | **Frontend funkcionalnosti: pregled i uređivanje profila**      |             |                    |                |                 |       3h     | 
 | **Frontend funkcionalnosti: prikaz lokacije putem karte**       |             |                    |                |                 |       3h     |                   |
+| **Izrada dizajna u Figmi**       |             |                    |                |                 |       5h     |          5h         |
 | **Postavljanje aplikacije na poslužitelj**       |             |                    |       3h         |         5h        |            |                   |
 
 # Dijagram pregleda promjena 
