@@ -51,6 +51,8 @@
 
 > * Izrađivanje fronted djela /profile stranice
 >> * poveznica na issue: [#10](https://github.com/Pavle-Stanarevic/Stanari/issues/10)
+> * Izrađivanje frontend dijela stranice za popisa radionica i organiziranje radionica
+>> * poveznica na issue: [#14](https://github.com/Pavle-Stanarevic/Stanari/issues/14)
 > * Dovršavanje backenda za funkcionalnosti prijave i registracije
 > * Započinje razvoj nove funkcionalnosti: kreiranje radionica
 
@@ -62,6 +64,10 @@
 > * Potrebno je dovršiti implementaciju OAuth prijave
 >> * poveznica na issue: [#11](https://github.com/Pavle-Stanarevic/Stanari/issues/11)
 > * Provjera funkcionalnosti baze podataka
+>> * poveznica na issue: [#18](https://github.com/Pavle-Stanarevic/Stanari/issues/18)
+> * Popravljanje funckionalnosti stranice
+>> * poveznica na issue: [#21](https://github.com/Pavle-Stanarevic/Stanari/issues/21)
+>> * poveznica na issue: [#13](https://github.com/Pavle-Stanarevic/Stanari/issues/13)
 
 
 # Plan rada
