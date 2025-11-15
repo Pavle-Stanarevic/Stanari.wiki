@@ -35,9 +35,11 @@
 * Prisustvovali: T.Brajko, I.J.Kardum, B.Komočar, M.Malenica, P.Stanarević, F.Mihalj
 * Teme sastanka:
 
+> * Završen fronted landing page
+>> * poveznica na issue: #2
 > * Završavanje implementacija stranica za prijavu i registraciju
-> * Dovršena baza podataka
 >> * Frontend login i register forme dovršene
+>> * Dovršena baza podataka
 > * Backend kreće s implementacijom
 
 
