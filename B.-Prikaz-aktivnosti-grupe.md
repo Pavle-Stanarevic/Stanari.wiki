@@ -36,7 +36,7 @@
 * Teme sastanka:
 
 > * Završen fronted landing page
->> * poveznica na issue: #2
+>> * poveznica na issue: [#2](https://github.com/Pavle-Stanarevic/Stanari/issues/2)
 > * Završavanje implementacija stranica za prijavu i registraciju
 >> * Frontend login i register forme dovršene
 >> * Dovršena baza podataka
