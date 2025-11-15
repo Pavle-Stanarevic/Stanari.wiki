@@ -40,6 +40,7 @@
 > * Završavanje implementacija stranica za prijavu i registraciju
 >> * Frontend login i register forme dovršene
 >> * Dovršena baza podataka
+>>> * poveznica na issue: [#3](https://github.com/Pavle-Stanarevic/Stanari/issues/3) [#5](https://github.com/Pavle-Stanarevic/Stanari/issues/3) [#8](https://github.com/Pavle-Stanarevic/Stanari/issues/8)
 > * Backend kreće s implementacijom
 
 
