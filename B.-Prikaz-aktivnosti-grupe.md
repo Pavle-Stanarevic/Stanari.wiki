@@ -8,7 +8,7 @@
 
 2. sastanak
 * Datum: 15. listopada 2025.
-* Prisustvovali: I.J.Kardum, B.Komočar, M.Malenica, P.Stanarević, F.Mihalj
+* Prisustvovali: T.Brajko, I.J.Kardum, B.Komočar, M.Malenica, P.Stanarević, F.Mihalj
 * Teme sastanka:
 
 > * Napravljen GitHub repozitorij za tim
