@@ -39,7 +39,7 @@
 >> * poveznica na issue: [#2](https://github.com/Pavle-Stanarevic/Stanari/issues/2)
 > * Završavanje implementacija stranica za prijavu i registraciju
 >> * Frontend login i register forme dovršene
->> * Dovršena baza podataka
+>> * Dovršavane baze podataka
 >>> * poveznica na issue: [#3](https://github.com/Pavle-Stanarevic/Stanari/issues/3) [#5](https://github.com/Pavle-Stanarevic/Stanari/issues/3) [#8](https://github.com/Pavle-Stanarevic/Stanari/issues/8)
 > * Backend kreće s implementacijom
 
@@ -49,6 +49,8 @@
 * Prisustvovali: T.Brajko, I.J.Kardum, B.Komočar, M.Malenica, P.Stanarević, F.Mihalj
 * Teme sastanka:
 
+> * Izrađivanje fronted djela /profile stranice
+>> * poveznica na issue: [#10](https://github.com/Pavle-Stanarevic/Stanari/issues/10)
 > * Dovršavanje backenda za funkcionalnosti prijave i registracije
 > * Započinje razvoj nove funkcionalnosti: kreiranje radionica
 
@@ -58,6 +60,7 @@
 * Teme sastanka:
 
 > * Potrebno je dovršiti implementaciju OAuth prijave
+>> * poveznica na issue: [#11](https://github.com/Pavle-Stanarevic/Stanari/issues/11)
 > * Provjera funkcionalnosti baze podataka
 
 
