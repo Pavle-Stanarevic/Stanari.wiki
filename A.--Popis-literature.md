@@ -1,5 +1,3 @@
-Kontinuirano osvježavanje
-Popisati sve reference i literaturu koja je pomogla pri ostvarivanju projekta.
 1. Programsko inženjerstvo, FER ZEMRIS, http://www.fer.hr/predmet/proinz
 2. Objektno orijentirano programiranje, FER, https://www.fer.unizg.hr/predmet/oop
 3. Baze podataka, FER, https://www.fer.unizg.hr/predmet/bazpod
