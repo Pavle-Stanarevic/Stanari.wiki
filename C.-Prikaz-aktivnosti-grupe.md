@@ -270,10 +270,7 @@
 
 # Dijagram pregleda promjena 
 
-Prenijeti dijagram pregleda promjena nad datotekama projekta. Potrebno je na kraju
-projekta generirane grafove s githuba prenijeti u ovo poglavlje dokumentacije. Dijagrami
-za vlastiti projekt se mogu preuzeti s github.com stranice, u izborniku Repository, pritiskom
-na stavku Contributors.
+<img width="1106" height="435" alt="image" src="https://github.com/user-attachments/assets/d918a0fa-bb68-49d3-9ce0-1bf7211bcdbe" />
 
 # Kjučni izazovi i rješenja
 
