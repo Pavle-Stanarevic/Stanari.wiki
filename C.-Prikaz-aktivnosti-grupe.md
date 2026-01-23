@@ -260,6 +260,12 @@
 | **Frontend funkcionalnosti: admin - odobravanje organizatora i određivanje članarina**      |             |                    |                |                |      3h      | 
 | **Frontend funkcionalnosti: prikaz lokacije putem karte**       |             |                    |                |                 |       6h     |                   |
 | **Izrada dizajna u Figmi**       |             |                    |                |                 |       5h     |          5h         |
+| **Backend funkcionalnosti: dodavanje proizvoda i radionica u košaricu**       |     4h     |          |     4h    |         |            |            |
+| **Backend funkcionalnosti: plaćanje (Stripe i PayPal)**       |     6h     |          |     2h    |         |            |            |
+| **Backend funkcionalnosti: odobravanje organizatora na admin panelu**       |     1h     |          |     5h    |         |            |            |
+| **Backend funkcionalnosti: blokiranje korisnika na admin panelu**       |     1h     |          |     4h    |         |            |            |
+| **Backend funkcionalnosti: odjavljivanje s radionica**       |     2h     |          |     2h    |         |            |            |
+| **Backend funkcionalnosti: mogućnost pretplate i slanje mailova**       |     5h     |          |     2h    |         |            |            |
 | **Postavljanje aplikacije na poslužitelj**       |             |                    |       3h         |         5h        |            |                   |
 
 # Dijagram pregleda promjena 
