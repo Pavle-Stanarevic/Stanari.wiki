@@ -18,3 +18,5 @@
 |  0.16| Ažurirani dijagrami stanja, aktivnosti, komponenti i razmještaja | Ivan Josip Kardum | 23.1.2026 |
 |  0.17| Dodani podaci o ispitivanju komponenti | Marko Malenica | 23.1.2026 |
 |  0.18| Dodani podaci o ispitivanju sustava | Ivan Josip Kardum | 23.1.2026 |
+|  0.19| Ažurirane upute za puštanje u pogon | Marko Malenica | 23.1.2026 |
+| 1.0  | Dokumentacija finalizirana | Ivan Josip Kardum | 23.1.2026 |
