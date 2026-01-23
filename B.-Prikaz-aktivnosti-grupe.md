@@ -166,7 +166,11 @@
 | **Frontend funkcionalnosti: radionice i filtriranje**           |             |                    |                |                 |              |       10h            |
 | **Frontend funkcionalnosti: izložbe i prijave**                 |             |                    |                |                 |      2h        |                   8h|
 | **Frontend funkcionalnosti: trgovina i košarica**               |             |                    |                |                 |              |                   4h|
-| **Frontend funkcionalnosti: pregled i uređivanje profila**      |             |                    |                |                 |       6h     | 
+| **Frontend funkcionalnosti: pregled termina putem Google kalendara**               |             |                    |                |                 |       4h       |                   |
+| **Frontend funkcionalnosti: pregled i uređivanje profila**      |             |                    |                |                 |       8h     |
+| **Frontend funkcionalnosti: odabir plana**      |             |                    |                |                |       4h     | 
+| **Frontend funkcionalnosti: plaćanje**      |             |                    |                |               |     3h       | 
+| **Frontend funkcionalnosti: admin - odobravanje organizatora i određivanje članarina**      |             |                    |                |                |      3h      | 
 | **Frontend funkcionalnosti: prikaz lokacije putem karte**       |             |                    |                |                 |       6h     |                   |
 | **Izrada dizajna u Figmi**       |             |                    |                |                 |       5h     |          5h         |
 | **Postavljanje aplikacije na poslužitelj**       |             |                    |       3h         |         5h        |            |                   |
