@@ -72,30 +72,50 @@
 
 # Plan rada
 
-| Aktivnost                                  | T1 | T2 | T3 | T4 | T5 | T6 |
-|--------------------------------------------|:--:|:--:|:--:|:--:|:--:|:--:|
-| Organizacija tima i komunikacije           | PS |    |    |    |    |    |
-| Kreiran GitHub repozitorij                 | BK|    |    |    |    |    |
-| Postavljen Discord server                  | BK |    |    |    |    |    |
-| Definirane uloge                           | PS |    |    |    |    |    |
-| Dizajn svih stranica (Figma)               |    | PS, FM | PS, FM|    |    |    |
-| Funkcionalni zahtjevi                      | TB, BK | TB, BK |    |    |    |    |
-| Arhitektura i dizajn sustava               |    |    | BK |    |    |    |
-| Izrada baze podataka                       |    | IJK| MM |    |    |    |
-| Backend: Login/Register                    |    |    | BK | TB |    |    |
-| Frontend: Login/Register                   |    |    | FM, PS | FM, PS|    |    |
-| Backend: OAuth (Google prijava)            |    |    |    | BK | BK |    |
-| Frontend: OAuth (Google prijava)           |    |    |    | PS | PS |    |
-| Backend: Kreiranje radionica               |    |    |    | BK | TB |    |
-| Frontend: Prijava na radionicu             |    |    |    | PS | FM |    |
-| Backend: Prijava na radionicu              |    |    |    | BK | TB |    |
-| Frontend: Uređivanje profila               |    |    |    |    | PS | FM |
-| Integracija front–back                     |    |    |    |    | BK | PS |
-| Implementacija karte (OSM / Google Maps)   |    |    |    |    | FM |    |
-| Testiranje API-ja                           |    |    |    |    | TB | BK |
-| Testiranje frontenda                       |    |    |    |    |    | PS, FM |
-| Dokumentacija (Dnevnik sastajanja)         | FM | FM | FM | FM | FM | FM |
-| Dokumentacija (tehnička)                   |    | IJK| MM |    |    |    |
+| Aktivnost                                  | T1 | T2 | T3 | T4 | T5 | T6 | T7 | T8 | T9 | T10 | T11 | T12 | T13 |
+|--------------------------------------------|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:---:|:---:|:---:|:---:|
+| Organizacija tima i komunikacije           | PS |    |    |    |    |    |    |    |    |     |     |     |     |
+| Kreiran GitHub repozitorij                 | BK |    |    |    |    |    |    |    |    |     |     |     |     |
+| Postavljen Discord server                  | BK |    |    |    |    |    |    |    |    |     |     |     |     |
+| Definirane uloge                           | PS |    |    |    |    |    |    |    |    |     |     |     |     |
+| Dizajn svih stranica (Figma)               |    | PS, FM | PS, FM |    |    |    |    |    |    |     |     |     |     |
+| Funkcionalni zahtjevi                      | TB, BK | TB, BK |    |    |    |    |    |    |    |     |     |     |     |
+| Arhitektura i dizajn sustava               |    |    | BK |    |    |    |    |    |    |     |     |     |     |
+| Izrada baze podataka                       |    | IJK | MM |    |    |    |    |    |    |     |     |     |     |
+| Backend: Login/Register                    |    |    | BK | TB |    |    |    |    |    |     |     |     |     |
+| Frontend: Login/Register                   |    |    | FM, PS | FM, PS |    |    |    |    |    |     |     |     |     |
+| Backend: OAuth (Google prijava)            |    |    |    | BK | BK |    |    |    |    |     |     |     |     |
+| Frontend: OAuth (Google prijava)           |    |    |    | PS | PS |    |    |    |    |     |     |     |     |
+| Backend: Kreiranje radionica               |    |    |    | BK | TB |    |    |    |    |     |     |     |     |
+| Frontend: Prijava na radionicu             |    |    |    | PS | FM |    |    |    |    |     |     |     |     |
+| Backend: Prijava na radionicu              |    |    |    | BK | TB |    |    |    |    |     |     |     |     |
+| Frontend: Uređivanje profila               |    |    |    |    | PS | FM |    |    |    |     |     |     |     |
+| Backend: Uređivanje profila                |    |    |    |    | BK | TB |    |    |    |     |     |     |     |
+| Integracija front–back                     |    |    |    |    | BK | PS |  |    |    |     |     |     |     |
+| Implementacija karte (OSM / Google Maps)   |    |    |    |    | FM |    |  |    |    |     |     |     |     |
+| Testiranje API-ja                          |    |    |    |    | TB | BK |  |    |    |     |     |     |     |
+| Testiranje frontenda                       |    |    |    |    |    | PS, FM |  |    |    | PS, FM | PS, FM | PS, FM  |     |
+| Frontend: Izrada shopa i košarice          |    |    |    |    |    |    |    |  | PS, FM |     |     |     |     |
+| Backend: Shop i košarica (API)             |    |    |    |    |    |    |    |  | TB, BK |     |     |     |     |
+| Frontend: Prikaz izložbi                   |    |    |    |    |    |    |    |  |    |     |     |     |     |
+| Backend: Izložbe (lista)                   |    |    |    |    |    |    |    |  |    |     |     |     |     |
+| Frontend: Detalji izložbe                  |    |    |    |    |    |    |    |  |    |     |     |     |     |
+| Backend: Izložbe (detalji)                 |    |    |    |    |    |    |    |  |    |     |     |     |     |
+| Frontend: Pretraživanje i filtriranje      |    |    |    |    |    |    |    |  | PS |  PS   |     |     |     |
+| Backend: Pretraživanje/filtri izložbi      |    |    |    |    |    |    |    | BK, TB | TB, BK |     |     |     |     |
+| Frontend: Plaćanje (UI)                    |    |    |    |    |    |    |    |  |  | FM |  FM   |     |     |
+| Backend: Plaćanje (API / integracija)      |    |    |    |    |    |    |    |  |  |  |     |   TB, BK  |  TB, BK   |
+| Frontend: Potvrda plaćanja                 |    |    |    |    |    |    |    |    |  | FM |   FM  |     |     |
+| Backend: Potvrda plaćanja (status/webhook) |    |    |    |    |    |    |    |    |  |  |     | TB, BK    |  TB, BK   |
+| Frontend: Admin                            |    |    |    |    |    |    |    |    |    |    | FM | PS |     |     |
+| Backend: Admin                             |    |    |    |    |    |    |    |    |    | BK, TB | TB, BK |     |     |
+| Testiranje admin sučelja                   |    |    |    |    |    |    |    |    |    |    |    | FM, PS |  |
+| Testiranje admin API-ja                    |    |    |    |    |    |    |    |    |    |    |    | TB | BK |
+| Dokumentacija (Dnevnik sastajanja)         | FM | FM | FM | FM | FM | FM |    | FM | FM | FM | FM | FM | FM |
+| Dokumentacija (tehnička)                   |    | IJK | MM |    |    |    |  |  |  | IJK, MM | IJK, MM | IJK, MM | IJK, MM |
+| Deploy / priprema prezentacije             |    |    |    |    |    |    |    |    |    |     |     | BK | BK, PS |
+
+
 
 
 
@@ -105,7 +125,7 @@
 
 | Aktivnost                     | Toni Brajko | Ivan Josip Kardum | Bruno Komočar | Marko Malenica | Filip Mihalj | Pavle Stanarević |
 |------------------------------|:-----------:|:------------------:|:--------------:|:---------------:|:-------------:|:-----------------:|
-| Opis projektnog zadatka      |             |         1h         |                |                 |               |                   |
+| Opis projektnog zadatka      |             |         1h         |                |                 |               |         1h        |
 | Funkcionalni zahtjevi        |       2h    |         2h         |        2h      |        2h       |               |                   |
 | Opis pojedinih obrazaca      |             |                    |                |        2h       |               |                   |
 | Dijagram obrazaca            |             |                    |                |        1h       |               |                   |
@@ -141,11 +161,11 @@
 | **Implementacija backend API-ja za izložbe**      |             |                    |                |                 |              |                   |
 | **Implementacija backend API-ja za trgovinu i recenzije**       |             |                    |                |                 |              |                   |
 | **Upload i upravljanje datotekama (slike)**                     |      2h       |                    |                |                 |              |                   |
-| **Frontend dizajn glavnih stranica (layout, navigacija)**       |             |                    |                |                 |       2h     |       5h            |
+| **Frontend dizajn glavnih stranica (layout, navigacija)**       |             |                    |                |                 |       2h     |       8h            |
 | **Frontend funkcionalnosti: registracija i prijava**            |             |                    |                |                 |       4h     |       2h            |
-| **Frontend funkcionalnosti: radionice i filtriranje**           |             |                    |                |                 |              |       4h            |
-| **Frontend funkcionalnosti: izložbe i prijave**                 |             |                    |                |                 |              |                   |
-| **Frontend funkcionalnosti: trgovina i košarica**               |             |                    |                |                 |              |                   |
+| **Frontend funkcionalnosti: radionice i filtriranje**           |             |                    |                |                 |              |       10h            |
+| **Frontend funkcionalnosti: izložbe i prijave**                 |             |                    |                |                 |              |                   8h|
+| **Frontend funkcionalnosti: trgovina i košarica**               |             |                    |                |                 |              |                   4h|
 | **Frontend funkcionalnosti: pregled i uređivanje profila**      |             |                    |                |                 |       3h     | 
 | **Frontend funkcionalnosti: prikaz lokacije putem karte**       |             |                    |                |                 |       3h     |                   |
 | **Izrada dizajna u Figmi**       |             |                    |                |                 |       5h     |          5h         |
