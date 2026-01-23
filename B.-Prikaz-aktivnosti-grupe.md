@@ -183,10 +183,10 @@
 | Testiranje frontenda                       |    |    |    |    |    | PS, FM |  |    |    | PS, FM | PS, FM | PS, FM  |     |
 | Frontend: Izrada shopa i košarice          |    |    |    |    |    |    |    |  | PS, FM |     |     |     |     |
 | Backend: Shop i košarica (API)             |    |    |    |    |    |    |    |  | TB, BK |     |     |     |     |
-| Frontend: Prikaz izložbi                   |    |    |    |    |    |    |    |  |    |     |     |     |     |
-| Backend: Izložbe (lista)                   |    |    |    |    |    |    |    |  |    |     |     |     |     |
-| Frontend: Detalji izložbe                  |    |    |    |    |    |    |    |  |    |     |     |     |     |
-| Backend: Izložbe (detalji)                 |    |    |    |    |    |    |    |  |    |     |     |     |     |
+| Frontend: Prikaz izložbi                   |    |    |    |    |    |    |    |  |  FM  |  PS   |     |     |     |
+| Backend: Izložbe (lista)                   |    |    |    |    |    |    |    |  | BK   |  TB   |     |     |     |
+| Frontend: Detalji izložbe                  |    |    |    |    |    |    |    |  | PS, FM   |     |     |     |     |
+| Backend: Izložbe (detalji)                 |    |    |    |    |    |    |    |  |    |  BK, TB   |     |     |     |
 | Frontend: Pretraživanje i filtriranje      |    |    |    |    |    |    |    |  | PS |  PS   |     |     |     |
 | Backend: Pretraživanje/filtri izložbi      |    |    |    |    |    |    |    | BK, TB | TB, BK |     |     |     |     |
 | Frontend: Plaćanje (UI)                    |    |    |    |    |    |    |    |  |  | FM |  FM   |     |     |
@@ -220,17 +220,17 @@
 | Opis ostalih zahtjeva        |             |                    |                |        1h       |               |                   |
 | Arhitektura i dizajn sustava |             |         3h         |                |                 |               |                   |
 | Baza podataka                |             |         1h         |                |                 |               |                   |
-| Dijagram razreda             |             |         2h         |                |                 |               |                   |
-| Dijagram stanja              |             |                    |                |                 |               |                   |
-| Dijagram aktivnosti          |             |                    |                |                 |               |                   |
-| Dijagram komponenti          |             |                    |                |                 |               |                   |
-| Korištene tehnologije i alati|             |                    |                |                 |               |                   |
-| Ispitivanje programskog rješenja |         |                    |                |                 |               |                   |
-| Dijagram razmještaja         |             |                    |                |                 |               |                   |
-| Upute za puštanje u pogon    |             |                    |                |                 |               |                   |
+| Dijagram razreda             |             |         3h         |                |                 |               |                   |
+| Dijagram stanja              |             |         3h         |                |                 |               |                   |
+| Dijagram aktivnosti          |             |         3h         |                |        2h       |               |                   |
+| Dijagram komponenti          |             |         4h         |                |                 |               |                   |
+| Korištene tehnologije i alati|             |                    |                |        4h       |               |                   |
+| Ispitivanje programskog rješenja |         |         5h         |                |        6h       |               |                   |
+| Dijagram razmještaja         |             |         2h         |                |                 |               |                   |
+| Upute za puštanje u pogon    |             |                    |                |        5h       |               |                   |
 | Dnevnik sastajanja           |             |                    |                |                 |       1h      |                 |
-| Zaključak i budući rad       |             |                    |                |                 |               |                   |
-| Popis literature             |             |                    |                |                 |               |                   |
+| Zaključak i budući rad       |             |                    |                |        1h       |               |                   |
+| Popis literature             |             |         1h         |                |                 |               |                   |
 
 ### Dodatne stavke
 
