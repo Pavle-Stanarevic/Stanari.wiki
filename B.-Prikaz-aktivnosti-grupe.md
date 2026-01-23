@@ -130,7 +130,7 @@
 >> * poveznica na issue: [#58](https://github.com/Pavle-Stanarevic/Stanari/issues/58)
 
 12. sastanak
-* Datum: 24. prosinca 2025.
+* Datum: 21. prosinca 2025.
 * Prisustvovali: T.Brajko, I.J.Kardum, B.Komočar, M.Malenica, P.Stanarević, F.Mihalj
 * Teme sastanka:
 
