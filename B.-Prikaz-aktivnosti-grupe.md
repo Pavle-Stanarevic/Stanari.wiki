@@ -161,13 +161,13 @@
 | **Implementacija backend API-ja za izložbe**      |             |                    |                |                 |              |                   |
 | **Implementacija backend API-ja za trgovinu i recenzije**       |             |                    |                |                 |              |                   |
 | **Upload i upravljanje datotekama (slike)**                     |      2h       |                    |                |                 |              |                   |
-| **Frontend dizajn glavnih stranica (layout, navigacija)**       |             |                    |                |                 |       2h     |       8h            |
-| **Frontend funkcionalnosti: registracija i prijava**            |             |                    |                |         4h        |       4h     |       2h            |
+| **Frontend dizajn glavnih stranica (layout, navigacija)**       |             |                    |                |                 |       5h     |       8h            |
+| **Frontend funkcionalnosti: registracija i prijava**            |             |                    |                |                 |       4h     |       2h            |
 | **Frontend funkcionalnosti: radionice i filtriranje**           |             |                    |                |                 |              |       10h            |
-| **Frontend funkcionalnosti: izložbe i prijave**                 |             |                    |                |                 |              |                   8h|
+| **Frontend funkcionalnosti: izložbe i prijave**                 |             |                    |                |                 |      2h        |                   8h|
 | **Frontend funkcionalnosti: trgovina i košarica**               |             |                    |                |                 |              |                   4h|
-| **Frontend funkcionalnosti: pregled i uređivanje profila**      |             |                    |                |                 |       3h     | 
-| **Frontend funkcionalnosti: prikaz lokacije putem karte**       |             |                    |                |                 |       3h     |                   |
+| **Frontend funkcionalnosti: pregled i uređivanje profila**      |             |                    |                |                 |       6h     | 
+| **Frontend funkcionalnosti: prikaz lokacije putem karte**       |             |                    |                |                 |       6h     |                   |
 | **Izrada dizajna u Figmi**       |             |                    |                |                 |       5h     |          5h         |
 | **Postavljanje aplikacije na poslužitelj**       |             |                    |       3h         |         5h        |            |                   |
 
