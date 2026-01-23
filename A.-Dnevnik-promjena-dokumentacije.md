@@ -16,3 +16,5 @@
 |  0.14| Dodan zaključak i plan budućeg rada | Marko Malenica | 20.1.2026 |
 |  0.15| Dodani podaci o arhitekturi komponenata i razmještaja | Ivan Josip Kardum | 22.1.2026 |
 |  0.16| Ažurirani dijagrami stanja, aktivnosti, komponenti i razmještaja | Ivan Josip Kardum | 23.1.2026 |
+|  0.17| Dodani podaci o ispitivanju komponenti | Marko Malenica | 23.1.2026 |
+|  0.18| Dodani podaci o ispitivanju sustava | Ivan Josip Kardum | 23.1.2026 |
