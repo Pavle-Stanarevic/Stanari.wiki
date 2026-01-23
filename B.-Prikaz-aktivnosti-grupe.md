@@ -69,6 +69,105 @@
 >> * poveznica na issue: [#21](https://github.com/Pavle-Stanarevic/Stanari/issues/21)
 >> * poveznica na issue: [#13](https://github.com/Pavle-Stanarevic/Stanari/issues/13)
 
+7. sastanak
+* Datum: 19. studenoga 2025.
+* Prisustvovali: T.Brajko, I.J.Kardum, B.Komočar, M.Malenica, P.Stanarević, F.Mihalj
+* Teme sastanka:
+
+> * Omogućeno dodavanje radionica u bazu podataka
+>> * poveznica na issue: #21
+> * Popravljeno mijenjanje informacija na profilu korisnika
+>> * poveznica na issue: #17
+> * Objašnjeni i ispravljeni errori pri registraciji korisnika
+>> * poveznica na issue: #32
+
+8. sastanak
+* Datum: 26. studenoga 2025.
+* Prisustvovali: T.Brajko, I.J.Kardum, B.Komočar, M.Malenica, P.Stanarević, F.Mihalj
+* Teme sastanka:
+
+> * Onemogućeno organizatorima stvaranje radionica prije današnjeg datuma
+>> * poveznica na issue: #25
+> * Implementirano brisanje starih radionica
+>> * poveznica na issue: #26
+> * Izrada stranice za biranje plana plaćanja organizatora
+>> * poveznica na issue: #27
+
+9. sastanak
+* Datum: 3. prosinca 2025.
+* Prisustvovali: T.Brajko, I.J.Kardum, B.Komočar, M.Malenica, P.Stanarević, F.Mihalj
+* Teme sastanka:
+
+> * Izrada shopa
+>> * poveznica na issue: #28
+> * Izrada stranice za naplaćivanje
+>> * poveznica na issue: #32
+> * Promijenjene kategorije u shopu
+>> * poveznica na issue: #33
+
+10. sastanak
+* Datum: 10. prosinca 2025.
+* Prisustvovali: T.Brajko, I.J.Kardum, B.Komočar, M.Malenica, P.Stanarević, F.Mihalj
+* Teme sastanka:
+
+> * Osposobljeno plaćanje
+>> * poveznica na issue: #35
+> * Izrada stranice tima organizatora
+>> * poveznica na issue: #38
+> * Prikaz fotografija radionice
+>> * poveznica na issue: #40
+
+11. sastanak
+* Datum: 17. prosinca 2025.
+* Prisustvovali: T.Brajko, I.J.Kardum, B.Komočar, M.Malenica, P.Stanarević, F.Mihalj
+* Teme sastanka:
+
+> * Mijenjanje slike na profilu korisnika
+>> * poveznica na issue: #45
+> * Organizator se ne može prijaviti na radionicu – riješeno
+>> * poveznica na issue: #63
+> * Promjena pozadine stranica
+>> * poveznica na issue: #61
+
+12. sastanak
+* Datum: 21. prosinca 2025.
+* Prisustvovali: T.Brajko, I.J.Kardum, B.Komočar, M.Malenica, P.Stanarević, F.Mihalj
+* Teme sastanka:
+
+> * Dodana adresa, promjena lozinke i profilna slika korisnika
+>> * poveznica na issue: #56
+> * Dodana mogućnost mijenjanja slike i šifre
+>> * poveznica na issue: #55
+> * Evidentiranje rezervacija termina
+>> * poveznica na issue: #58
+
+13. sastanak
+* Datum: 7. siječnja 2026.
+* Prisustvovali: T.Brajko, I.J.Kardum, B.Komočar, M.Malenica, P.Stanarević, F.Mihalj
+* Teme sastanka:
+
+> * Backend podrška za plaćanje pretplate (Stripe i PayPal)
+>> * poveznica na issue: #51
+> * PayPal Sandbox – backend endpointi
+>> * poveznica na issue: #50
+> * Omogućeno plaćanje samo ako je pretplata spremljena u bazu
+>> * poveznica na issue: #49
+
+14. sastanak
+
+* Datum: 14. siječnja 2026.
+* Prisustvovali: T.Brajko, I.J.Kardum, B.Komočar, M.Malenica, P.Stanarević, F.Mihalj
+* Teme sastanka:
+
+> * Dodana admin uloga u sustav
+>> * poveznica na issue: #65
+> * Provjera valjanosti adrese radionice i izložbe
+>> * poveznica na issue: #71
+> * Prikaz opisa izložbe na stranici detalja izložbe
+>> * poveznica na issue: #80
+
+
+
 
 # Plan rada
 
