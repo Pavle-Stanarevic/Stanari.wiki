@@ -74,97 +74,84 @@
 * Prisustvovali: T.Brajko, I.J.Kardum, B.Komočar, M.Malenica, P.Stanarević, F.Mihalj
 * Teme sastanka:
 
-> * Omogućeno dodavanje radionica u bazu podataka
->> * poveznica na issue: #21
-> * Popravljeno mijenjanje informacija na profilu korisnika
->> * poveznica na issue: #17
-> * Objašnjeni i ispravljeni errori pri registraciji korisnika
->> * poveznica na issue: #32
+> * Napraviti page o biranju plana plaćanja za organizatore
+>> * poveznica na issue: [#26](https://github.com/Pavle-Stanarevic/Stanari/issues/26)
+> * Izrada shopa
+>> * poveznica na issue: [#27](https://github.com/Pavle-Stanarevic/Stanari/issues/27)
+> * Page za naplaćivanje
+>> * poveznica na issue: [#28](https://github.com/Pavle-Stanarevic/Stanari/issues/28)
 
 8. sastanak
 * Datum: 26. studenoga 2025.
 * Prisustvovali: T.Brajko, I.J.Kardum, B.Komočar, M.Malenica, P.Stanarević, F.Mihalj
 * Teme sastanka:
 
-> * Onemogućeno organizatorima stvaranje radionica prije današnjeg datuma
->> * poveznica na issue: #25
-> * Implementirano brisanje starih radionica
->> * poveznica na issue: #26
-> * Izrada stranice za biranje plana plaćanja organizatora
->> * poveznica na issue: #27
+> * Objasniti errore pri registraciji
+>> * poveznica na issue: [#32](https://github.com/Pavle-Stanarevic/Stanari/issues/32)
+> * Promijeniti kategorije u shopu
+>> * poveznica na issue: [#33](https://github.com/Pavle-Stanarevic/Stanari/issues/33)
+> * Osposobiti plaćanje
+>> * poveznica na issue: [#35](https://github.com/Pavle-Stanarevic/Stanari/issues/35)
 
 9. sastanak
 * Datum: 3. prosinca 2025.
 * Prisustvovali: T.Brajko, I.J.Kardum, B.Komočar, M.Malenica, P.Stanarević, F.Mihalj
 * Teme sastanka:
 
-> * Izrada shopa
->> * poveznica na issue: #28
-> * Izrada stranice za naplaćivanje
->> * poveznica na issue: #32
-> * Promijenjene kategorije u shopu
->> * poveznica na issue: #33
+> * Izrada stranice tima organizatora
+>> * poveznica na issue: [#38](https://github.com/Pavle-Stanarevic/Stanari/issues/38)
+> * Prikaz fotografija radionice
+>> * poveznica na issue: [#40](https://github.com/Pavle-Stanarevic/Stanari/issues/40)
+> * Mijenjanje slike na profilu
+>> * poveznica na issue: [#45](https://github.com/Pavle-Stanarevic/Stanari/issues/45)
 
 10. sastanak
 * Datum: 10. prosinca 2025.
 * Prisustvovali: T.Brajko, I.J.Kardum, B.Komočar, M.Malenica, P.Stanarević, F.Mihalj
 * Teme sastanka:
 
-> * Osposobljeno plaćanje
->> * poveznica na issue: #35
-> * Izrada stranice tima organizatora
->> * poveznica na issue: #38
-> * Prikaz fotografija radionice
->> * poveznica na issue: #40
+> * Ne mogu nastaviti na plaćanje ako pretplata nije spremljena u bazu
+>> * poveznica na issue: [#49](https://github.com/Pavle-Stanarevic/Stanari/issues/49)
+> * PayPal Sandbox – backend endpointi za plaćanje
+>> * poveznica na issue: [#50](https://github.com/Pavle-Stanarevic/Stanari/issues/50)
+> * Backend podrška za plaćanje pretplate (Stripe + PayPal)
+>> * poveznica na issue: [#51](https://github.com/Pavle-Stanarevic/Stanari/issues/51)
 
 11. sastanak
 * Datum: 17. prosinca 2025.
 * Prisustvovali: T.Brajko, I.J.Kardum, B.Komočar, M.Malenica, P.Stanarević, F.Mihalj
 * Teme sastanka:
 
-> * Mijenjanje slike na profilu korisnika
->> * poveznica na issue: #45
-> * Organizator se ne može prijaviti na radionicu – riješeno
->> * poveznica na issue: #63
-> * Promjena pozadine stranica
->> * poveznica na issue: #61
+> * Dodat mogućnost mijenjanja slike i šifre
+>> * poveznica na issue: [#55](https://github.com/Pavle-Stanarevic/Stanari/issues/55)
+> * Backend – dodati adresu, promjenu lozinke i profilnu sliku na profilu korisnika
+>> * poveznica na issue: [#56](https://github.com/Pavle-Stanarevic/Stanari/issues/56)
+> * Backend – evidentiranje rezervacija (kalendar integracija ili potvrda)
+>> * poveznica na issue: [#58](https://github.com/Pavle-Stanarevic/Stanari/issues/58)
 
 12. sastanak
-* Datum: 21. prosinca 2025.
+* Datum: 24. prosinca 2025.
 * Prisustvovali: T.Brajko, I.J.Kardum, B.Komočar, M.Malenica, P.Stanarević, F.Mihalj
 * Teme sastanka:
 
-> * Dodana adresa, promjena lozinke i profilna slika korisnika
->> * poveznica na issue: #56
-> * Dodana mogućnost mijenjanja slike i šifre
->> * poveznica na issue: #55
-> * Evidentiranje rezervacija termina
->> * poveznica na issue: #58
+> * Promjena pozadine stranica
+>> * poveznica na issue: [#61](https://github.com/Pavle-Stanarevic/Stanari/issues/61)
+> * Organizator se ne može prijaviti na radionicu
+>> * poveznica na issue: [#63](https://github.com/Pavle-Stanarevic/Stanari/issues/63)
+> * Backend – dodati ulogu admin u sustav
+>> * poveznica na issue: [#65](https://github.com/Pavle-Stanarevic/Stanari/issues/65)
 
 13. sastanak
 * Datum: 7. siječnja 2026.
 * Prisustvovali: T.Brajko, I.J.Kardum, B.Komočar, M.Malenica, P.Stanarević, F.Mihalj
 * Teme sastanka:
 
-> * Backend podrška za plaćanje pretplate (Stripe i PayPal)
->> * poveznica na issue: #51
-> * PayPal Sandbox – backend endpointi
->> * poveznica na issue: #50
-> * Omogućeno plaćanje samo ako je pretplata spremljena u bazu
->> * poveznica na issue: #49
-
-14. sastanak
-
-* Datum: 14. siječnja 2026.
-* Prisustvovali: T.Brajko, I.J.Kardum, B.Komočar, M.Malenica, P.Stanarević, F.Mihalj
-* Teme sastanka:
-
-> * Dodana admin uloga u sustav
->> * poveznica na issue: #65
-> * Provjera valjanosti adrese radionice i izložbe
->> * poveznica na issue: #71
+> * Provjera je li adresa radionice/izložbe valjana adresa
+>> * poveznica na issue: [#71](https://github.com/Pavle-Stanarevic/Stanari/issues/71)
 > * Prikaz opisa izložbe na stranici detalja izložbe
->> * poveznica na issue: #80
+>> * poveznica na issue: [#80](https://github.com/Pavle-Stanarevic/Stanari/issues/80)
+
+
 
 
 
