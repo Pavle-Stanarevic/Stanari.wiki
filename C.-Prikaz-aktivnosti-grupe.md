@@ -268,9 +268,21 @@
 | **Backend funkcionalnosti: mogućnost pretplate i slanje mailova**       |     5h     |          |     2h    |         |            |            |
 | **Postavljanje aplikacije na poslužitelj**       |             |                    |       3h         |         5h        |            |                   |
 
+
 # Dijagram pregleda promjena 
 
 <img width="1106" height="435" alt="image" src="https://github.com/user-attachments/assets/d918a0fa-bb68-49d3-9ce0-1bf7211bcdbe" />
+<img width="548" height="264" alt="image" src="https://github.com/user-attachments/assets/67e335e2-6ba1-445c-ab9e-ec625edc54ca" />
+<img width="540" height="266" alt="image" src="https://github.com/user-attachments/assets/ef904025-9a25-4a27-8433-30531bfe0230" />
+
+<img width="543" height="269" alt="image" src="https://github.com/user-attachments/assets/e4c1dab6-3a3c-4a25-bb20-8ac7d6435698" />
+<img width="544" height="274" alt="image" src="https://github.com/user-attachments/assets/14d60bdd-eb13-455e-becb-5ab2b622ea07" />
+
+<img width="552" height="270" alt="image" src="https://github.com/user-attachments/assets/3f9b4687-28d1-4199-853a-7c4f75b0b183" />
+<img width="545" height="268" alt="image" src="https://github.com/user-attachments/assets/66c8f50c-c6ea-4d14-b899-66613d323e9b" />
+
+
+
 
 # Kjučni izazovi i rješenja
 
