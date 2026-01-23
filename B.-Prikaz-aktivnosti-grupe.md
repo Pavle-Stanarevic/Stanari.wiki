@@ -271,8 +271,46 @@ na stavku Contributors.
 
 # Kjučni izazovi i rješenja
 
-* Zaključno
-* Opis izazova: Glavni izazovi tijekom projekta (npr. kašnjenje u razvoju, tehnički problemi).
-* Rješenja: Način na koji su izazovi riješeni, kao i naučene lekcije koje su doprinijele napretku tima.
+### Deploy aplikacije na Render
+**Izazov:**  
+Prilikom deployanja aplikacije na platformu Render pojavili su se problemi vezani uz konfiguraciju okruženja, povezivanje backend servisa s bazom podataka te pravilno postavljanje produkcijskih varijabli.
+
+**Rješenje:**  
+Problem je riješen postupnim testiranjem konfiguracije, jasnim razdvajanjem razvojne i produkcijske okoline te prilagodbom postavki za cloud bazu podataka. Time je omogućeno stabilno i dostupno produkcijsko okruženje aplikacije.
+
+### Ispravno modeliranje baze podataka
+**Izazov:**  
+Tijekom razvoja pokazalo se da početni model baze podataka nije u potpunosti pokrivao sve relacije između korisnika, radionica, narudžbi i plaćanja, što je uzrokovalo poteškoće u daljnjoj implementaciji.
+
+**Rješenje:**  
+Model baze podataka je revidiran i prilagođen stvarnim poslovnim pravilima aplikacije. Jasnije su definirane relacije i odgovornosti entiteta, što je rezultiralo stabilnijim backendom i lakšim proširenjem funkcionalnosti.
+
+### Integracija sustava za plaćanje
+**Izazov:**  
+Dodavanje online plaćanja zahtijevalo je povezivanje vanjskog servisa s postojećim sustavom narudžbi te osiguravanje ispravnog tijeka procesa naplate.
+
+**Rješenje:**  
+Integracija je provedena korištenjem vanjskog servisa za plaćanje uz jasno definirane korake naplate i obradu povratnih informacija. Time je omogućena sigurna i pouzdana realizacija plaćanja unutar aplikacije.
+
+### Uvođenje OAuth autentikacije
+**Izazov:**  
+Implementacija OAuth prijave (npr. putem Google računa) zahtijevala je dodatnu konfiguraciju, rukovanje tokenima i usklađivanje s postojećim sustavom korisnika.
+
+**Rješenje:**  
+OAuth autentikacija je uspješno integrirana u backend, uz povezivanje vanjskih korisničkih podataka s internim modelom korisnika. Time je korisnicima omogućena brža i jednostavnija prijava u sustav.
+
+### Povezivanje svih komponenti u backendu
+**Izazov:**  
+Jedan od izazova bio je osigurati pravilnu komunikaciju između frontend dijela aplikacije, backend servisa, baze podataka i vanjskih servisa (plaćanja, OAuth).
+
+**Rješenje:**  
+Kroz jasno definirane API rute, servisni sloj i dosljednu strukturu backenda ostvarena je stabilna povezanost svih komponenti sustava. Time je poboljšana održivost i čitljivost koda.
+
+## Zaključno
+
+Tijekom razvoja aplikacije ClayPlay tim se susreo s nizom tehničkih i organizacijskih izazova, od modeliranja baze podataka do integracije vanjskih servisa i deployanja aplikacije u produkcijsko okruženje. Sustavnim rješavanjem problema, iterativnim razvojem i timskom suradnjom postignuto je stabilno i funkcionalno programsko rješenje.
+
+Stečena iskustva doprinijela su boljem razumijevanju arhitekture web aplikacija, rada s cloud okruženjima te važnosti kvalitetnog planiranja i testiranja sustava.
+
 
 
