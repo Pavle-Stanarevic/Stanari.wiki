@@ -162,7 +162,7 @@
 | **Implementacija backend API-ja za trgovinu i recenzije**       |             |                    |                |                 |              |                   |
 | **Upload i upravljanje datotekama (slike)**                     |      2h       |                    |                |                 |              |                   |
 | **Frontend dizajn glavnih stranica (layout, navigacija)**       |             |                    |                |                 |       2h     |       8h            |
-| **Frontend funkcionalnosti: registracija i prijava**            |             |                    |                |                 |       4h     |       2h            |
+| **Frontend funkcionalnosti: registracija i prijava**            |             |                    |                |         4h        |       4h     |       2h            |
 | **Frontend funkcionalnosti: radionice i filtriranje**           |             |                    |                |                 |              |       10h            |
 | **Frontend funkcionalnosti: izložbe i prijave**                 |             |                    |                |                 |              |                   8h|
 | **Frontend funkcionalnosti: trgovina i košarica**               |             |                    |                |                 |              |                   4h|
