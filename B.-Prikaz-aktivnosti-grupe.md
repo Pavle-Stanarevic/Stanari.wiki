@@ -165,9 +165,9 @@
 | Postavljen Discord server                  | BK |    |    |    |    |    |    |    |    |     |     |     |     |
 | Definirane uloge                           | PS |    |    |    |    |    |    |    |    |     |     |     |     |
 | Dizajn svih stranica (Figma)               |    | PS, FM | PS, FM |    |    |    |    |    |    |     |     |     |     |
-| Funkcionalni zahtjevi                      | TB, BK | TB, BK |    |    |    |    |    |    |    |     |     |     |     |
-| Arhitektura i dizajn sustava               |    |    | BK |    |    |    |    |    |    |     |     |     |     |
-| Izrada baze podataka                       |    | IJK | MM |    |    |    |    |    |    |     |     |     |     |
+| Funkcionalni zahtjevi                      | TB, BK | TB, BK |    | IJK, MM |    |    |    |    |    |     |     |     |     |
+| Arhitektura i dizajn sustava               |    |    | BK | IJK, MM | IJK, MM |    |    |    |    |     |     |     |     |
+| Izrada baze podataka                       |    | IJK, MM  | IJK, MM |    |    |    |    |IJK, MM |    |     |     |     |     |
 | Backend: Login/Register                    |    |    | BK | TB |    |    |    |    |    |     |     |     |     |
 | Frontend: Login/Register                   |    |    | FM, PS | FM, PS |    |    |    |    |    |     |     |     |     |
 | Backend: OAuth (Google prijava)            |    |    |    | BK | BK |    |    |    |    |     |     |     |     |
@@ -198,7 +198,8 @@
 | Testiranje admin sučelja                   |    |    |    |    |    |    |    |    |    |    |    | FM, PS |  |
 | Testiranje admin API-ja                    |    |    |    |    |    |    |    |    |    |    |    | TB | BK |
 | Dokumentacija (Dnevnik sastajanja)         | FM | FM | FM | FM | FM | FM |    | FM | FM | FM | FM | FM | FM |
-| Dokumentacija (tehnička)                   |    | IJK | MM |    |    |    |  |  |  | IJK, MM | IJK, MM | IJK, MM | IJK, MM |
+| Dokumentacija (tehnička)                   |    |IJK, MM | IJK, MM  |  IJK, MM   |    |    |  |  | IJK, MM  | IJK, MM | IJK, MM | IJK, MM | IJK, MM |
+| Ispitivanje programskog rješenja           |    |    |    |    |    |    |    |    |    |     |     | IJK, MM | IJK, MM |
 | Deploy / priprema prezentacije             |    |    |    |    |    |    |    |    |    |     |     | BK | BK, PS |
 
 
